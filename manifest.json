@@ -1,8 +1,8 @@
 {
   "balanceOperationCount": 848,
   "dataFile": "trades.latest.enc",
-  "recordCount": 82241,
-  "sha256": "eb848fb257789770a480d4a77f5bf8bbf37193dba593322baa4aa57d0ae3c391",
-  "updatedAt": "2026-11-24 01:25:56",
-  "version": "2026-11-24T01:25:56.175+08:00-eb848fb257789770"
+  "recordCount": 82267,
+  "sha256": "9166fb6232612fff9afec49e80815c4b5fc9a4294a11fa1e469c93b29d419f19",
+  "updatedAt": "2026-11-24 09:15:55",
+  "version": "2026-11-24T09:15:55.020+08:00-9166fb6232612fff"
 }
